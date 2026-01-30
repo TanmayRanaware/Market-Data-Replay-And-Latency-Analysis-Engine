@@ -1,0 +1,12 @@
+# Market Data Replay & Latency Analysis Engine
+# Python 3.10+ required
+
+# Optional: for histogram-based latency percentiles (falls back to sorted list if not installed)
+hdrhistogram>=0.11.2
+
+# For config file support
+pyyaml>=6.0
+
+# Testing
+pytest>=7.0
+pytest-asyncio>=0.21

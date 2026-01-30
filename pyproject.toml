@@ -1,0 +1,15 @@
+[project]
+name = "market-replay-latency"
+version = "0.1.0"
+description = "Market Data Replay & Latency Analysis Engine"
+requires-python = ">=3.10"
+dependencies = [
+    "hdrhistogram>=0.11.2",
+    "pyyaml>=6.0",
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
